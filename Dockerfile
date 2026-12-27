@@ -45,7 +45,7 @@ RUN set -eux; \
 RUN set -eux; \
     apk add --no-cache \
         python3=${PYTHON_VERSION} \
-        rsync=3.4.3-r0 \
+        rsync=3.5.2-r1 \
         docker-cli=29.5.2-r0; \
     /opt/venv/bin/pip install --no-cache-dir \
         molecule==26.6.0 \
